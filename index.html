@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Tic-Tac-Toe</h1>
+    <div class="controls">
+      <label>Mode:
+        <select id="mode">
+          <option value="single">Single Player</option>
+          <option value="local">Two Players (Local)</option>
+        </select>
+      </label>
+      <label id="difficulty-label">Difficulty:
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+      <button id="restart">Restart</button>
+    </div>
+
+    <div id="status">Current player: X</div>
+
+    <div id="board" class="board" aria-label="Tic Tac Toe board"></div>
+
+    <footer>
+      <small>Simple Tic-Tac-Toe — single-file frontend example</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
